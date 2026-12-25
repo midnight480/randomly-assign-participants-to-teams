@@ -22,7 +22,7 @@
     "aws-cdk": "^2.1146.0",
     "aws-cdk-lib": "^2.274.0",
     "constructs": "^10.3.0",
-    "esbuild": "^0.24.0",
+    "esbuild": "^0.28.2",
     "ts-node": "^10.9.2",
     "typescript": "^5.3.3"
   }
